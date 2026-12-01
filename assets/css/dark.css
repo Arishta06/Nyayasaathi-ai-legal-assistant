@@ -1,0 +1,220 @@
+/* ==========================================
+   NYAYAAI DARK THEME (HIGH-CONTRAST & PRO)
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+/* Main Canvas & Global Font */
+html, body, .stApp {
+    background-color: #0b0f17 !important;
+    color: #e2e8f0 !important;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif !important;
+}
+
+.main .block-container {
+    background-color: #0b0f17 !important;
+    max-width: 1200px !important;
+}
+
+header[data-testid="stHeader"] {
+    background: #0b0f17 !important;
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+    background-color: #111827 !important;
+    border-right: 1px solid #1f2937 !important;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #9ca3af !important;
+}
+
+section[data-testid="stSidebar"] h1, 
+section[data-testid="stSidebar"] h2, 
+section[data-testid="stSidebar"] h3,
+section[data-testid="stSidebar"] strong {
+    color: #f3f4f6 !important;
+}
+
+/* Typography Hierarchy */
+h1 {
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    color: #f9fafb !important;
+}
+
+h2 {
+    font-size: 1.4rem !important;
+    font-weight: 600 !important;
+    color: #f3f4f6 !important;
+}
+
+h3 {
+    font-size: 1.15rem !important;
+    font-weight: 600 !important;
+    color: #e5e7eb !important;
+}
+
+p, span, label, li, .stMarkdown {
+    color: #9ca3af !important;
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+}
+
+strong, b {
+    color: #f3f4f6 !important;
+}
+
+/* Fix Text Inputs & Textareas Font Color */
+.stTextInput input, 
+.stTextArea textarea {
+    background-color: #111827 !important;
+    border: 1px solid #1f2937 !important;
+    border-radius: 8px !important;
+    color: #f9fafb !important; /* Fixed dark text bug */
+    font-size: 0.925rem !important;
+}
+
+.stTextInput input:focus, 
+.stTextArea textarea:focus {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2) !important;
+}
+
+/* Password Visibility Toggle Eye Button Fix */
+.stTextInput div[data-baseweb="input"] {
+    background-color: #111827 !important;
+    border: 1px solid #1f2937 !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}
+
+.stTextInput div[data-baseweb="input"] button {
+    background-color: #1f2937 !important;
+    border: none !important;
+    border-left: 1px solid #374151 !important;
+}
+
+.stTextInput div[data-baseweb="input"] button svg {
+    fill: #f3f4f6 !important;
+    color: #f3f4f6 !important;
+}
+
+/* Form Submit & Standalone Buttons */
+.stButton > button, 
+.stFormSubmitButton > button {
+    background: #2563eb !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    padding: 0.55rem 1.25rem !important;
+    transition: all 0.2s ease !important;
+}
+
+.stButton > button:hover, 
+.stFormSubmitButton > button:hover {
+    background: #1d4ed8 !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3) !important;
+}
+
+.stButton > button *, 
+.stFormSubmitButton > button * {
+    color: #ffffff !important;
+}
+
+/* Radio Buttons Accent Fix (Blue Accent) */
+div[data-baseweb="radio"] div[aria-checked="true"] {
+    background-color: #2563eb !important;
+    border-color: #2563eb !important;
+}
+
+div[data-baseweb="radio"] div[aria-checked="true"] > div {
+    background-color: #ffffff !important;
+}
+
+/* Tab Navigation */
+button[data-baseweb="tab"] {
+    background: transparent !important;
+    color: #9ca3af !important;
+    font-weight: 500 !important;
+    border-bottom: 2px solid transparent !important;
+}
+
+button[aria-selected="true"][data-baseweb="tab"] {
+    color: #3b82f6 !important;
+    border-bottom: 2px solid #3b82f6 !important;
+    font-weight: 600 !important;
+}
+
+/* Cards, Forms, and Metrics */
+div[data-testid="stForm"], 
+div.stContainer[data-test-scroll-behavior="normal"],
+[data-testid="metric-container"] {
+    background: #111827 !important;
+    border: 1px solid #1f2937 !important;
+    border-radius: 10px !important;
+    padding: 1.25rem !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #f9fafb !important;
+    font-size: 1.6rem !important;
+    font-weight: 700 !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #6b7280 !important;
+    font-size: 0.85rem !important;
+}
+
+/* Chat Input Bar */
+[data-testid="stChatInput"] {
+    background: #0b0f17 !important;
+    border: none !important;
+}
+
+[data-testid="stChatInput"] form {
+    background: #111827 !important;
+    border: 1px solid #1f2937 !important;
+    border-radius: 12px !important;
+}
+
+[data-testid="stChatInput"] textarea {
+    background: #111827 !important;
+    color: #f9fafb !important;
+}
+
+/* Alert Boxes & Banners */
+[data-testid="stWarning"], .stAlert {
+    background: rgba(217, 119, 6, 0.1) !important;
+    border: 1px solid rgba(217, 119, 6, 0.3) !important;
+    color: #fcd34d !important;
+    border-radius: 8px !important;
+}
+
+/* Dividers & Scrollbars */
+hr, .section-divider {
+    border: none !important;
+    border-top: 1px solid #1f2937 !important;
+    margin: 1.75rem 0 !important;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0b0f17;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1f2937;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #374151;
+}
