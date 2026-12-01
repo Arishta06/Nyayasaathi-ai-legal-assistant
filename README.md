@@ -13,7 +13,6 @@
 - **Sample Output References:** Includes example output PDFs (`NyayaAI_Answer.pdf`, `NyayaSaathi_Answer.pdf`) to demonstrate generated responses.
 
 ## Project Structure
-```text
 Nyayasaathi-ai-legal-assistant/
 ├── app.py                  # Main Streamlit application entry point
 ├── pages/                  # Multi-page Streamlit views
@@ -25,3 +24,30 @@ Nyayasaathi-ai-legal-assistant/
 ├── NyayaAI_Answer.pdf      # Sample generated output
 ├── NyayaSaathi_Answer.pdf  # Sample generated output
 └── requirements.txt        # Python dependencies
+
+## **Tech Stack**
+Language: Python
+Web Interface: Streamlit
+Generative AI: Google Gemini (gemini-2.5-flash)
+Data & Document Handling: Python utility modules, database/storage layer, and sample PDFs
+
+## **Quick Start**
+1. **Clone the Repository**
+    
+    git clone [https://github.com/Arishta06/nyayasaathi-ai-legal-assistant.git](https://github.com/Arishta06/nyayasaathi-ai-legal-assistant.git)
+    cd nyayasaathi-ai-legal-assistant
+2. **Install Dependencies**
+    ```Bash
+    pip install -r requirements.txt
+3. **Configure Environment Variables**
+    Set your Gemini API key before launching the app (e.g., in a .env file or your environment):
+    ```Bash
+    export GEMINI_API_KEY="your_api_key_here"
+4. **Run the Application**
+    ```Bash
+    streamlit run app.py
+
+## **Disclaimer**
+This application is designed to assist with understanding and summarizing legal texts for informational and educational purposes and does not constitute formal legal advice.
+
+Developed by Arishta Jaiswal (Arishta06) as part of an AI and Python application portfolio.
